@@ -4,8 +4,10 @@ I am a highly motivated developer. I teach at 🇧🇭 Bahrain polytechnic and i
 you can contact me through my email
 hassanali92.ha@gmail.com
 
-- 🔭 I’m currently working on my Typing Practice game, a Freshrss mobile client and a new 3d platformer game
-- 🌱 I’m currently learning Rust, Flutter, Javascript, Typescript and Svelte
+- I’m currently working on my Typing Practice game, a Freshrss mobile client and a new 3d mini golf game
+- I’m currently learning Rust, Flutter, Javascript, Typescript and Svelte at Reboot01
+- Please check my project on Play Store: [Play Store profile](https://play.google.com/store/apps/developer?id=Hasan+Kadhem)
+- And App Store: [App Store page](https://apps.apple.com/us/developer/hasan-kadhem/id1758906915)
 
 ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HassanAliKadhem&theme=github)
 
