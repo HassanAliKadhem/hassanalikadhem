@@ -1,11 +1,12 @@
 ### Hi there 👋
 
-I am a highly motivated developer. I teach at 🇧🇭 Bahrain polytechnic and i'm also a student at Reboot01 coding institute. i like using Dart, Flutter, Typescript, C#, Rust and Go
+I am a highly motivated developer. I teach part-time at 🇧🇭 Bahrain polytechnic and i'm also a student at Reboot01 coding institute. i enjoy using Dart, Flutter, Typescript, C#, Rust and Go
 you can contact me through my email
 hassanali92.ha@gmail.com
 
-- I’m currently working on my Typing Practice game, a Freshrss mobile client and a new 3d mini golf game
-- I’m currently learning Rust, Flutter, Javascript, Typescript and Svelte at Reboot01
+- I’m currently working on my Typing Practice game, [Link Pouch](https://linkpouch.netlify.app/), a Open source [Freshrss mobile client](https://github.com/HassanAliKadhem/fresh_reader) and [Golf Adventure](https://hasankadhem.netlify.app/golfadventure)
+- I Just finished learning Rust, Flutter, Javascript, Typescript and Svelte at Reboot01
+- I Just got Oracle APEX certified, [Verification](https://catalog-education.oracle.com/pls/certview/sharebadge?id=1AE12FC4A6864F6FDE1649D0F096A5E53E9D8DECAA83EB845364ADA046990899)
 - Please check my project on Play Store: [Play Store profile](https://play.google.com/store/apps/developer?id=Hasan+Kadhem)
 - And App Store: [App Store page](https://apps.apple.com/us/developer/hasan-kadhem/id1758906915)
 
